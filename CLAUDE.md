@@ -1,6 +1,6 @@
 # prj02: Family orchestrator — rules for every session
 
-The rule book is **[swjl-droid/ai-platform](https://github.com/swjl-droid/ai-platform) `CLAUDE.md`**
+The rule book is **[swjl-labs/ai-platform](https://github.com/swjl-labs/ai-platform) `CLAUDE.md`**
 (database rules 1-7, tenant separation, keys and secrets, gateway copy route A+, forget me, secret
 scan, lint, working with John). Read it first; this file only adds what is specific to prj02.
 

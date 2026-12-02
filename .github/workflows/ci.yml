@@ -2,6 +2,7 @@ name: CI
 
 on:
   pull_request:
+  merge_group: # run the same checks in the merge queue (APLM-R1)
   push:
     branches: [main]
 
